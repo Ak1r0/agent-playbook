@@ -6,9 +6,6 @@
 Ces règles s'appliquent **toujours**, y compris à tout sous-agent ou exécutant, et
 priment sur toute procédure (commande, agent) qui dirait le contraire.
 
-Décision du propriétaire, qui remplace l'ancienne règle « jamais de commit sans
-validation ».
-
 ## GIT-1 — Commit et push sur une branche de travail : autorisés sans demander
 
 Une branche de travail est une branche de tâche ou de fonctionnalité, ni protégée ni
